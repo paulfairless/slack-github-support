@@ -1,0 +1,6 @@
+flask
+slack_sdk
+PyGithub
+python-dotenv
+pytest
+mock
